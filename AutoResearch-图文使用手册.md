@@ -1,5 +1,3 @@
-# AutoResearch 图文使用手册
-
 面向初次使用者，包含完整操作步骤、18 张前端截图及编号指引。
 
 [下载 PDF 图文版](https://raw.githubusercontent.com/wiki/yzbcs/Autoresearch/AutoResearch_%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf)
