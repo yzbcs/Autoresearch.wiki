@@ -12,9 +12,9 @@
 - [10. 暂停与故障：照这个顺序处理](https://github.com/yzbcs/Autoresearch/wiki/10.%20%E6%9A%82%E5%81%9C%E4%B8%8E%E6%95%85%E9%9A%9C%EF%BC%9A%E7%85%A7%E8%BF%99%E4%B8%AA%E9%A1%BA%E5%BA%8F%E5%A4%84%E7%90%86)
 - [11. 常见问题速查](https://github.com/yzbcs/Autoresearch/wiki/11.%20%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E9%80%9F%E6%9F%A5)
 - [12. 交付前最后一次人工检查](https://github.com/yzbcs/Autoresearch/wiki/12.%20%E4%BA%A4%E4%BB%98%E5%89%8D%E6%9C%80%E5%90%8E%E4%B8%80%E6%AC%A1%E4%BA%BA%E5%B7%A5%E6%A3%80%E6%9F%A5)
+- [科研导航（Research Journey）](https://github.com/yzbcs/Autoresearch/wiki/Research-Journey)
 - [附录 A：启动和远程访问](https://github.com/yzbcs/Autoresearch/wiki/%E9%99%84%E5%BD%95%20A%EF%BC%9A%E5%90%AF%E5%8A%A8%E5%92%8C%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE)
 - [附录 B：文件存放与备份](https://github.com/yzbcs/Autoresearch/wiki/%E9%99%84%E5%BD%95%20B%EF%BC%9A%E6%96%87%E4%BB%B6%E5%AD%98%E6%94%BE%E4%B8%8E%E5%A4%87%E4%BB%BD)
 - [附录 C：本手册依据与验证范围](https://github.com/yzbcs/Autoresearch/wiki/%E9%99%84%E5%BD%95%20C%EF%BC%9A%E6%9C%AC%E6%89%8B%E5%86%8C%E4%BE%9D%E6%8D%AE%E4%B8%8E%E9%AA%8C%E8%AF%81%E8%8C%83%E5%9B%B4)
 
 [PDF 下载](https://raw.githubusercontent.com/wiki/yzbcs/Autoresearch/AutoResearch_%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf)
-
