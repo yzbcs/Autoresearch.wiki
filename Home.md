@@ -6,6 +6,10 @@
 
 [下载 PDF 图文版](https://raw.githubusercontent.com/wiki/yzbcs/Autoresearch/AutoResearch_%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf)
 
+## 功能补充
+
+[Research Journey：科研航线补充指南](https://github.com/yzbcs/Autoresearch/wiki/Research-Journey) · 适用于 `front` 分支，含航线交互与中英文切换。原章节、PDF 和截图继续沿用。
+
 ## 按章节阅读
 
 - [1. 先弄懂：这个软件替你完成什么](https://github.com/yzbcs/Autoresearch/wiki/1.%20%E5%85%88%E5%BC%84%E6%87%82%EF%BC%9A%E8%BF%99%E4%B8%AA%E8%BD%AF%E4%BB%B6%E6%9B%BF%E4%BD%A0%E5%AE%8C%E6%88%90%E4%BB%80%E4%B9%88)

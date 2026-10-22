@@ -17,3 +17,7 @@
 - [附录 C：本手册依据与验证范围](https://github.com/yzbcs/Autoresearch/wiki/%E9%99%84%E5%BD%95%20C%EF%BC%9A%E6%9C%AC%E6%89%8B%E5%86%8C%E4%BE%9D%E6%8D%AE%E4%B8%8E%E9%AA%8C%E8%AF%81%E8%8C%83%E5%9B%B4)
 
 [PDF 下载](https://raw.githubusercontent.com/wiki/yzbcs/Autoresearch/AutoResearch_%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf)
+
+## 功能补充
+
+- [Research Journey：科研航线补充指南](https://github.com/yzbcs/Autoresearch/wiki/Research-Journey)（`front` 分支）
