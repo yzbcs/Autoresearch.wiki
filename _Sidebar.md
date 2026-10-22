@@ -18,6 +18,3 @@
 
 [PDF 下载](https://raw.githubusercontent.com/wiki/yzbcs/Autoresearch/AutoResearch_%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf)
 
-## 功能补充
-
-- [Research Journey：科研航线补充指南](https://github.com/yzbcs/Autoresearch/wiki/Research-Journey)（`research-journey` 分支）

@@ -6,9 +6,6 @@
 
 [下载 PDF 图文版](https://raw.githubusercontent.com/wiki/yzbcs/Autoresearch/AutoResearch_%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf)
 
-## 功能补充
-
-[Research Journey：科研航线补充指南](https://github.com/yzbcs/Autoresearch/wiki/Research-Journey) · 适用于 `research-journey` 分支，含航线交互与中英文切换。原章节、PDF 和截图继续沿用。
 
 ## 按章节阅读
 
