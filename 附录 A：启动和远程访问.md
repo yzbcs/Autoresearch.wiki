@@ -30,4 +30,4 @@ ssh -p 45017 -L 8760:127.0.0.1:8760 root@connect.westd.seetacloud.com
 
 ---
 
-[手册首页](https://github.com/yzbcs/Autoresearch/wiki) · [上一章](https://github.com/yzbcs/Autoresearch/wiki/12-%E4%BA%A4%E4%BB%98%E5%89%8D%E6%9C%80%E5%90%8E%E4%B8%80%E6%AC%A1%E4%BA%BA%E5%B7%A5%E6%A3%80%E6%9F%A5) · [下一章](https://github.com/yzbcs/Autoresearch/wiki/%E9%99%84%E5%BD%95%20B%EF%BC%9A%E6%96%87%E4%BB%B6%E5%AD%98%E6%94%BE%E4%B8%8E%E5%A4%87%E4%BB%BD)
+[手册首页](https://github.com/yzbcs/Autoresearch/wiki) · [上一章](https://github.com/yzbcs/Autoresearch/wiki/12.%20%E4%BA%A4%E4%BB%98%E5%89%8D%E6%9C%80%E5%90%8E%E4%B8%80%E6%AC%A1%E4%BA%BA%E5%B7%A5%E6%A3%80%E6%9F%A5) · [下一章](https://github.com/yzbcs/Autoresearch/wiki/%E9%99%84%E5%BD%95%20B%EF%BC%9A%E6%96%87%E4%BB%B6%E5%AD%98%E6%94%BE%E4%B8%8E%E5%A4%87%E4%BB%BD)
