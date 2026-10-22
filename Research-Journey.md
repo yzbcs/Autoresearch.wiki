@@ -1,8 +1,8 @@
 # Research Journey：科研航线使用指南
 
-本页是原图文使用手册的补充，适用于 `front` 分支。原手册、PDF、截图与章节编号继续沿用；本次只收紧现有页面间距、留白和区域尺寸，原有控件、配色与操作流程保持一致。
+本页是原图文使用手册的补充，适用于 `research-journey` 分支。原手册、PDF、截图与章节编号继续沿用；本次只收紧现有页面间距、留白和区域尺寸，原有控件、配色与操作流程保持一致。
 
-代码版本：[front / ef4297f](https://github.com/yzbcs/Autoresearch/commit/ef4297f)。本补充页说明该分支功能；合并前，`main` 分支不保证提供此入口。
+代码版本：[research-journey / ef4297f](https://github.com/yzbcs/Autoresearch/commit/ef4297f)。本补充页说明该分支功能；合并前，`main` 分支不保证提供此入口。
 
 ## 从哪里进入
 

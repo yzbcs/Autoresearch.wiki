@@ -8,7 +8,7 @@
 
 ## 功能补充
 
-[Research Journey：科研航线补充指南](https://github.com/yzbcs/Autoresearch/wiki/Research-Journey) · 适用于 `front` 分支，含航线交互与中英文切换。原章节、PDF 和截图继续沿用。
+[Research Journey：科研航线补充指南](https://github.com/yzbcs/Autoresearch/wiki/Research-Journey) · 适用于 `research-journey` 分支，含航线交互与中英文切换。原章节、PDF 和截图继续沿用。
 
 ## 按章节阅读
 

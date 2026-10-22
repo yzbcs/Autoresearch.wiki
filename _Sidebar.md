@@ -20,4 +20,4 @@
 
 ## 功能补充
 
-- [Research Journey：科研航线补充指南](https://github.com/yzbcs/Autoresearch/wiki/Research-Journey)（`front` 分支）
+- [Research Journey：科研航线补充指南](https://github.com/yzbcs/Autoresearch/wiki/Research-Journey)（`research-journey` 分支）
